@@ -1,0 +1,24 @@
+.week-wrapper {
+    display: flex;
+    gap: 1px;
+}
+.day-of-week {
+    width: 200px;
+    height: 50px;
+    background-color: orange;
+    text-align: center;
+    padding: auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+.day {
+    width: 200px;
+    height: 150px;
+    background-color: rgb(235, 191, 111);
+    &:hover{
+        background-color: rgb(20, 20, 19);
+    }
+}
